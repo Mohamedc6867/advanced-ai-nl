@@ -18,6 +18,8 @@
 | advies | 13 december 2026 | Omslagpunt berekend en advies aangepast | In week 7 hing mijn advies af van een score van minstens 4 op 5. Nu hangt het af van de tijd zonder tool, met de fouten al meegerekend. | Ja, gebruiken, als kiezen zonder tool langer duurt dan ongeveer 40 seconden |
 | correctie | 13 december 2026 | Uurkost van €30 naar €10 per uur, alles herrekend | €10 vind ik realistischer. Het blijft een eigen aanname. | Waarde van €214,50 naar €71,50, netto van €210,61 naar €67,61 per jaar, omslagpunt van ongeveer 30 naar ongeveer 40 seconden |
 | open punt | 13 december 2026 | Twee oude metingen kan ik niet meer nagaan | Setup B in `modellen.md` staat als GPT-5.6 Sol Instant, maar ik weet niet meer zeker of dat klopt. En op 13 oktober noteerde ik voor v1 eerst 3 op 5, terwijl in Run 1 van `test-set.md` T01, T04 en T05 fout zijn (2 op 5). | Beide blijven staan zoals toen genoteerd. Ik gebruik ze niet voor mijn eindscore of advies |
+| meting | 14 december 2026 | Tijd zonder tool gemeten met een timer: 4 min 15 s, 5 min 36 s en 4 min 02 s | De 5 minuten waren een schatting. Nu gebruik ik het gemiddelde van de meting. | Gemiddeld 277,7 s, ongeveer 4 min 38 s (n = 3). Netto van €67,61 naar €61,80 per jaar, bereik €52,53 tot €76,97. Omslagpunt blijft ongeveer 40 seconden |
+| correctie | 14 december 2026 | Nieuw zwakste cijfer: 3 keer per week | De tijd zonder tool is nu gemeten. Hoe vaak ik de tool gebruik, heb ik nooit gemeten. | Bij 1 keer per week is het netto €20,60 per jaar in plaats van €61,80 |
 
 ## Klaar voor de memo
 
@@ -32,5 +34,5 @@ Mijn metingen met prompt v2, naast elkaar:
 
 - **Mijn eindscore:** 3 van 5 inputs, op GPT-6 Instant, met prompt v2 (3 runs, foutmarge 3–3 op 5).
 - **Hoe groot was mijn steekproef?** Klein: n = 5 foto's (T01–T05), elk drie keer getest. Mijn kost (€0,025 per run) is op een ander model gemeten: GPT-5.6 Terra, medium.
-- **Welk cijfer vertrouw ik het minst?** De 5 minuten zonder tool. Dat is een schatting, ik heb het niet gemeten.
-- **Wat verandert er aan mijn advies als dat cijfer fout is?** Mijn advies is ja: de tool gebruiken, als kiezen zonder tool langer duurt dan ongeveer 40 seconden. Is het 2 min 30 s in plaats van 5 minuten, dan zakt het netto van €67,61 naar €28,61 per jaar, maar mijn advies blijft ja. Duurt het minder dan ongeveer 40 seconden, dan wordt het nee. De berekening staat in `value-chain.md`.
+- **Welk cijfer vertrouw ik het minst?** De 3 keer per week dat ik de tool gebruik. Dat is een aanname, ik heb het nooit bijgehouden. De tijd zonder tool is nu wel gemeten: gemiddeld 4 min 38 s (n = 3).
+- **Wat verandert er aan mijn advies als dat cijfer fout is?** Mijn advies is ja: de tool gebruiken, als kiezen zonder tool langer duurt dan ongeveer 40 seconden. Gebruik ik de tool maar 1 keer per week, dan zakt het netto van €61,80 naar €20,60 per jaar. Mijn advies blijft ja, want ook dan win ik elke keer tijd, maar het levert veel minder op. De berekening staat in `value-chain.md`.
